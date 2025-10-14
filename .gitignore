@@ -1,0 +1,10 @@
+.env
+node_modules/
+db
+middleware
+routes
+app.js
+gitignore
+package-lock.json
+answercontroller.js
+quationcontroller.js
